@@ -10,7 +10,7 @@ A small Java Swing console for a Minecraft server. Chinese and English documenta
 
 [中文说明](#中文说明) · [English](#english)
 
-当前版本：**v1.0.0**（变更记录见 [CHANGELOG.md](CHANGELOG.md)）。这一版已在真实运行的 Forge 1.20.1 服务端上验证启动、控制台命令、安全关窗、保存识别和外层启动器清理。
+当前版本：**v1.0.0**。这一版已在真实运行的 Forge 1.20.1 服务端上验证启动、控制台命令、安全关窗、保存识别和外层启动器清理。
 
 ---
 
