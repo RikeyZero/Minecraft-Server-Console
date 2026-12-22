@@ -1,0 +1,10 @@
+*.sh text eol=lf
+mvnw text eol=lf
+mvnw.cmd text eol=crlf
+.mvn/** text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.java text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.jar binary

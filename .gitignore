@@ -1,0 +1,12 @@
+target/
+out/
+build/
+MinecraftServerConsole.jar
+*.lnk
+*.log
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
